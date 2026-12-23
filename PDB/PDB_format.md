@@ -95,3 +95,21 @@ ATOM
 77 – 78 元素符号, 右对齐
 79 – 80 原子电荷
 ```
+
+即使 Occupancy 和 B-factor 之间没有空格，也符合 PDB 固定列宽规范。
+
+```
+列范围	  字段	                含义
+1–6	    Record name	        ATOM / HETATM
+7–11	  Atom serial        	原子编号
+13–16	  Atom name	          原子名称
+18–20	  Residue name	      残基名称
+22	    Chain ID	          链编号
+23–26	  Residue sequence	  残基编号
+31–38	  X	                  X坐标
+39–46	  Y	                  Y坐标  
+47–54	  Z	                  Z坐标
+55–60	  Occupancy	          原子占有率
+61–66	  Temperature factor	B-factor
+77–78	  Element	            元素符号
+```
